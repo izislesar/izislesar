@@ -1,0 +1,369 @@
+{
+ "key": "801625b8",
+ "stars": 0,
+ "contributions": 79,
+ "repos": 26,
+ "followers": 5,
+ "languages": [
+  [
+   "Rust",
+   735473
+  ],
+  [
+   "Python",
+   322766
+  ],
+  [
+   "Nix",
+   1935
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 15,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 4
+ },
+ "pins": [
+  {
+   "name": "mars-ssh",
+   "url": "https://github.com/izislesar/mars-ssh",
+   "text": "A dark, split-pane Linux SSH client in Rust with instant local input and optional reconnect.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "focaltech-fte4800-linux-driver",
+   "url": "https://github.com/izislesar/focaltech-fte4800-linux-driver",
+   "text": "Linux kernel SPI transport and native libfprint support for FocalTech FTE4800 / FT9368 fingerprint sensors.",
+   "fork": true,
+   "stars": 1,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "maka",
+   "url": "https://github.com/izislesar/maka",
+   "text": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "nomad",
+   "url": "https://github.com/izislesar/nomad",
+   "text": "Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "helm-charts",
+   "url": "https://github.com/izislesar/helm-charts",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Go Template",
+   "topics": []
+  },
+  {
+   "name": "moby",
+   "url": "https://github.com/izislesar/moby",
+   "text": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "nvim-config",
+   "url": "https://github.com/izislesar/nvim-config",
+   "text": "The best Neovim configuration in the world: my arsenal",
+   "fork": true,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "sqlfluff",
+   "url": "https://github.com/izislesar/sqlfluff",
+   "text": "A modular SQL linter and auto-formatter with support for multiple dialects and templated code.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "airflow",
+   "url": "https://github.com/izislesar/airflow",
+   "text": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "nixpkgs",
+   "url": "https://github.com/izislesar/nixpkgs",
+   "text": "Nix Packages collection & NixOS",
+   "fork": true,
+   "stars": 0,
+   "language": "Nix",
+   "topics": []
+  },
+  {
+   "name": "grafana",
+   "url": "https://github.com/izislesar/grafana",
+   "text": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "signoz",
+   "url": "https://github.com/izislesar/signoz",
+   "text": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "vector",
+   "url": "https://github.com/izislesar/vector",
+   "text": "A high-performance observability data pipeline.",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "mars-ssh",
+   "url": "https://github.com/izislesar/mars-ssh",
+   "text": "A dark, split-pane Linux SSH client in Rust with instant local input and optional reconnect.",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "sshius",
+   "url": "https://github.com/izislesar/sshius",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "rox",
+   "url": "https://github.com/izislesar/rox",
+   "text": ":earth_africa: BeWelcome lets you share a place to stay, connect with travellers, meet up and find accommodation on your journey. It is and will always be a free, open source, non for profit, democratic community.",
+   "fork": true,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "ardupilot",
+   "url": "https://github.com/izislesar/ardupilot",
+   "text": "ArduPlane, ArduCopter, ArduRover, ArduSub source",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "zellij",
+   "url": "https://github.com/izislesar/zellij",
+   "text": "A terminal workspace with batteries included",
+   "fork": true,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "podman",
+   "url": "https://github.com/izislesar/podman",
+   "text": "Podman: A tool for managing OCI containers and pods.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "auto-cpufreq",
+   "url": "https://github.com/izislesar/auto-cpufreq",
+   "text": "Automatic CPU speed & power optimizer for Linux",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "gvisor",
+   "url": "https://github.com/izislesar/gvisor",
+   "text": "Application Kernel for Containers",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "salt",
+   "url": "https://github.com/izislesar/salt",
+   "text": "Software to automate the management and configuration of infrastructure and applications at scale.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "remna-ansible-playbooks",
+   "url": "https://github.com/izislesar/remna-ansible-playbooks",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "utls",
+   "url": "https://github.com/izislesar/utls",
+   "text": "Fork of the Go standard TLS library, providing low-level access to the ClientHello for mimicry purposes.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  },
+  {
+   "name": "tgnews",
+   "url": "https://github.com/izislesar/tgnews",
+   "text": "Коллектор новостей для тг-каналов",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "izislesar",
+   "url": "https://github.com/izislesar/izislesar",
+   "text": "profile card",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Xray-core",
+   "url": "https://github.com/izislesar/Xray-core",
+   "text": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.",
+   "fork": true,
+   "stars": 0,
+   "language": "Go",
+   "topics": []
+  }
+ ]
+}
